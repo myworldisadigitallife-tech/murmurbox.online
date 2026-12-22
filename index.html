@@ -16,6 +16,7 @@
   <meta name="twitter:description" content="A compact, wireless, battery-powered portable Bluetooth speaker.">
   <link rel="icon" href="./images/Navy%20Ear%20and%20Soundwave%20Icon.png" type="image/png">
   <link rel="stylesheet" href="./styles.css">
+  <script src="./contact.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,6 +58,7 @@
         <a href="#features">The speaker</a>
         <a href="#accessibility">Listening needs</a>
         <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
       </nav>
       <a class="header-cta" href="#shop">Explore the price <span aria-hidden="true">↗</span></a>
     </div>
@@ -127,7 +129,45 @@
         <p class="eyebrow">A note on listening needs</p>
         <h2 id="accessibility-title">Your needs are personal.<br><em>Clear information should not be.</em></h2>
         <p>We want people with hearing disabilities to be able to evaluate MurmurBox with clear, honest information. The product is described here as a portable Bluetooth speaker; it is not presented as a hearing aid or medical device.</p>
-        <p>Amplification, dialogue clarity, visual alerts, hearing-aid or cochlear-implant compatibility, and other accessibility features are <strong>[TBD]</strong>. Please confirm any feature you rely on before buying. If you have questions, contact us at <span class="placeholder-text">[CONTACT EMAIL]</span>.</p>
+        <p>Amplification, dialogue clarity, visual alerts, hearing-aid or cochlear-implant compatibility, and other accessibility features are <strong>[TBD]</strong>. Please confirm any feature you rely on before buying. If you have questions, <a href="#contact">send us an inquiry</a>.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div class="contact-copy">
+          <p class="eyebrow">A note to MurmurBox</p>
+          <h2 id="contact-title">Questions are<br><em>welcome here.</em></h2>
+          <p>Ask about the speaker, accessibility information, or anything else you’d like us to clarify.</p>
+          <p class="contact-privacy">Your inquiry and email address will be saved to the MurmurBox activity feed. This form does not send email or an automatic reply. Please don’t include sensitive information. See our <a href="./privacy.html">privacy policy</a>.</p>
+        </div>
+        <form class="contact-form" id="contact-form" method="post">
+          <div class="form-field">
+            <label for="contact-name">Name <span>(optional)</span></label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100">
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email address</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="contact-subject">What’s your question about?</label>
+            <select id="contact-subject" name="subject" required>
+              <option value="" selected disabled>Choose a topic</option>
+              <option value="Product details">Product details</option>
+              <option value="Accessibility">Accessibility</option>
+              <option value="Ordering">Ordering</option>
+              <option value="Other">Something else</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Your message</label>
+            <textarea id="contact-message" name="message" rows="5" maxlength="4000" required></textarea>
+          </div>
+          <button class="button button-dark" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          <noscript><p class="form-status">Enable JavaScript to send an inquiry with this form.</p></noscript>
+        </form>
       </div>
     </section>
 

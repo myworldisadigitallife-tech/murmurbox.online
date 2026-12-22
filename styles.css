@@ -184,6 +184,36 @@ h1 em, h2 em { color: var(--accent); font-weight: 400; }
   font-family: var(--serif);
   font-size: 3.8rem;
 }
+.contact-section { padding-block: 6rem; background: var(--paper-deep); }
+.contact-inner { display: grid; grid-template-columns: 0.8fr 1fr; gap: clamp(2rem, 7vw, 6rem); align-items: start; }
+.contact-copy { max-width: 430px; }
+.contact-copy h2 { margin-bottom: 1.25rem; }
+.contact-copy > p:not(.eyebrow) { color: var(--ink-soft); }
+.contact-privacy { margin-top: 2rem; padding-left: 1rem; border-left: 2px solid var(--accent); font-size: .82rem; }
+.contact-form { display: grid; gap: 1.1rem; padding: clamp(1.25rem, 3vw, 2rem); background: var(--white); border: 1px solid var(--line); }
+.form-field { display: grid; gap: .4rem; }
+.form-field label { font-size: .86rem; font-weight: 750; }
+.form-field label span { color: var(--ink-soft); font-size: .78rem; font-weight: 400; }
+.form-field input, .form-field select, .form-field textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: .7rem .8rem;
+  border: 1px solid #aaa69d;
+  border-radius: 0;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+.form-field textarea { min-height: 140px; resize: vertical; }
+.form-field input:focus-visible, .form-field select:focus-visible, .form-field textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.contact-form .button { justify-self: start; cursor: pointer; }
+.contact-form .button:disabled { cursor: wait; opacity: .7; transform: none; }
+.form-status { min-height: 1.5em; margin: 0; color: var(--ink-soft); font-size: .86rem; }
+.form-status[data-state="error"] { color: #8c241d; }
+.form-status[data-state="success"] { color: #245c3d; }
 .gallery-section { padding-block: 5rem 6rem; background: var(--navy); color: var(--white); }
 .gallery-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2.2rem; }
 .gallery-heading h2 { margin-bottom: 0; }
@@ -248,6 +278,8 @@ h1 em, h2 em { color: var(--accent); font-weight: 400; }
   .feature-card { min-height: 200px; }
   .accessibility-section { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 4.5rem; }
   .accessibility-marker { width: 76px; height: 76px; font-size: 2.7rem; }
+  .contact-section { padding-block: 4.5rem; }
+  .contact-inner { grid-template-columns: 1fr; gap: 1.5rem; }
   .gallery-section { padding-block: 4rem; }
   .gallery-heading { display: block; }
   .gallery-heading > p { margin-top: 1rem; }
